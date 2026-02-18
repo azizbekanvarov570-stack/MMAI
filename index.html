@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MMAI – Tez Orada</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      flex-direction: column;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin: 0;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    p {
+      font-size: 1.3em;
+      margin: 10px 0 20px;
+      animation: fadeInUp 1s ease-out;
+    }
+
+    .button {
+      padding: 12px 25px;
+      font-size: 1em;
+      background-color: #fff;
+      color: #6c5ce7;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s;
+      animation: fadeIn 2s ease-out;
+    }
+
+    .button:hover {
+      background-color: #ffeaa7;
+      color: #6c5ce7;
+    }
+
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-50px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(50px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <h1>MMAI Platform</h1>
+  <p>O‘zbekiston uchun lokal mehmonxona va hostel tizimi</p>
+  <p><strong>Tez orada ishga tushadi!</strong></p>
+  <a href="mailto:example@domain.com" class="button">Bizga yozing</a>
+</body>
+</html>
